@@ -1,3 +1,4 @@
 {
-  "MY_SHINIES.description": "#ALL players gain {Gold:diff()} [gold]Gold[/gold].\nDeal !D! damage."
+  "MY_SHINIES.description": "#ALL players gain {Gold:diff()} [gold]Gold[/gold].\nDeal !D! damage.",
+  "FIGHT_ME.description": "Deal {Damage:diff()} damage {HitCount:choose(2):twice|{HitCount:diff()} times}.\nGain {StrengthPower:diff()} [gold]Strength[/gold].\nThe enemy deals {EnemyStrength:diff()} additional damage to you."
 }

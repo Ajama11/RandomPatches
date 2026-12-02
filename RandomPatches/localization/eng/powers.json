@@ -1,5 +1,9 @@
 {
   "RANDOMPATCHES-TEST_POWER.description": "",
   "RANDOMPATCHES-TEST_POWER.smartDescription": "",
-  "RANDOMPATCHES-TEST_POWER.title": "TestPower"
+  "RANDOMPATCHES-TEST_POWER.title": "TestPower",
+
+  "RANDOMPATCHES-PROVOKING_POWER.title": "Provoking",
+  "RANDOMPATCHES-PROVOKING_POWER.description": "Take [blue]1[/blue] additional damage from the enemy.",
+  "RANDOMPATCHES-PROVOKING_POWER.smartDescription": "Take [blue]{Amount}[/blue] additional damage from [gold]{ApplierName}[/gold]."
 }
