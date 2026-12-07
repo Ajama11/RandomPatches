@@ -4,5 +4,7 @@
   "RANDOMPATCHES-BLUE_PLUSHIE.title": "Blue Plushie",
   "RANDOMPATCHES-GIANT_COOKIE.description": "",
   "RANDOMPATCHES-GIANT_COOKIE.flavor": "",
-  "RANDOMPATCHES-GIANT_COOKIE.title": "GiantCookie"
+  "RANDOMPATCHES-GIANT_COOKIE.title": "GiantCookie",
+
+  "FISHING_ROD.description": "Every {Combats:plural:normal combat|[blue]{}[/blue] normal combats}, [gold]Upgrade[/gold] a random card in your [gold]Deck[/gold].\nAt the start of your first [blue]{Repeat}[/blue] turns, put a random [gold]Upgraded[/gold] card from your [gold]Draw Pile[/gold] into your [gold]Hand[/gold]."
 }
