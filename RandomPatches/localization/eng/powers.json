@@ -5,5 +5,8 @@
 
   "RANDOMPATCHES-PROVOKING_POWER.title": "Provoking",
   "RANDOMPATCHES-PROVOKING_POWER.description": "Take [blue]1[/blue] additional damage from the enemy.",
-  "RANDOMPATCHES-PROVOKING_POWER.smartDescription": "Take [blue]{Amount}[/blue] additional damage from [gold]{ApplierName}[/gold]."
+  "RANDOMPATCHES-PROVOKING_POWER.smartDescription": "Take [blue]{Amount}[/blue] additional damage from [gold]{ApplierName}[/gold].",
+
+  "HELLRAISER_POWER.description": "Whenever you draw a card containing \"Strike\", play it against a random enemy.\nAt the start of your turn, draw [blue]1[/blue] additional card.",
+  "HELLRAISER_POWER.smartDescription": "Whenever you draw a card containing \"Strike\", play it against a random enemy.\nAt the start of your turn, draw [blue]{Amount}[/blue] additional {Amount:plural:card|cards}."
 }

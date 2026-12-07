@@ -47,13 +47,10 @@ public static class ReworkMyShiniesPatches
     }
     
     [HarmonyPatch(typeof(CardModel), nameof(CardModel.CanBeGeneratedInCombat), MethodType.Getter)]
-    [HarmonyPrefix]
-    private static bool HealingTagPrefix(CardModel __instance, ref bool __result)
+    [HarmonyPostfix]
+    private static void HealingTagPostfix(CardModel __instance, ref bool __result)
     {
-        if (__instance is not MyShinies) return true;
-        
-        __result = false;
-        return false;
+        if (__instance is MyShinies) __result = false;
     }
 
     [HarmonyPatch("OnPlay")]
