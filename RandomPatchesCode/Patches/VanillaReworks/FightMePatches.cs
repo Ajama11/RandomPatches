@@ -9,11 +9,11 @@ using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.Models.Powers;
 using RandomPatches.RandomPatchesCode.Powers;
 
-namespace RandomPatches.RandomPatchesCode.Patches;
+namespace RandomPatches.RandomPatchesCode.Patches.VanillaReworks;
 
 [HarmonyPatch(typeof(FightMe))]
 [SuppressMessage("ReSharper", "RedundantAssignment")]
-public static class ChangeFightMePatch
+public static class FightMePatches
 {
     [HarmonyPatch("OnPlay")]
     [HarmonyPrefix]

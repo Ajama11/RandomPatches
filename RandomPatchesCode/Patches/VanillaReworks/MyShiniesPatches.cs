@@ -11,11 +11,11 @@ using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.ValueProps;
 
-namespace RandomPatches.RandomPatchesCode.Patches;
+namespace RandomPatches.RandomPatchesCode.Patches.VanillaReworks;
 
 [HarmonyPatch(typeof(MyShinies))]
 [SuppressMessage("ReSharper", "RedundantAssignment")]
-public static class ReworkMyShiniesPatches
+public static class MyShiniesPatches
 {
     // Example of nuking a card into the Event Rarity, if I ever wanna do that at some point
     // [HarmonyPatch(typeof(MyShinies), MethodType.Constructor)]

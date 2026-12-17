@@ -10,7 +10,7 @@ using MegaCrit.Sts2.Core.Models;
 using MegaCrit.Sts2.Core.Models.Relics;
 using RandomPatches.RandomPatchesCode.Extensions;
 
-namespace RandomPatches.RandomPatchesCode.Patches;
+namespace RandomPatches.RandomPatchesCode.Patches.VanillaReworks;
 
 [HarmonyPatch]
 [SuppressMessage("ReSharper", "RedundantAssignment")]
