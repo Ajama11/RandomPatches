@@ -26,8 +26,12 @@
             <HintPath>$(Sts2DataDir)/sts2.dll</HintPath>
             <Private>false</Private>
         </Reference>
-        <Reference Include="avemujica">
-            <HintPath>C:/Users/Jenn/Documents/Steam SSD/steamapps/workshop/content/2868840/3749211696/AveMujica.dll</HintPath>
+        <Reference Include="AveMujica">
+            <HintPath>$(Sts2Path)/../../workshop/content/2868840/3749211696/AveMujica.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
+        <Reference Include="Aris">
+            <HintPath>$(Sts2Path)/../../workshop/content/2868840/3768482939/StS2Aris.dll</HintPath>
             <Private>false</Private>
         </Reference>
     </ItemGroup>

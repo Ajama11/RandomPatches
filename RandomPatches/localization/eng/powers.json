@@ -8,5 +8,7 @@
   "RANDOMPATCHES-PROVOKING_POWER.smartDescription": "Take [blue]{Amount}[/blue] additional damage from [gold]{ApplierName}[/gold].",
 
   "HELLRAISER_POWER.description": "Whenever you draw a card containing \"Strike\", play it against a random enemy.\nAt the start of your turn, draw [blue]1[/blue] additional card.",
-  "HELLRAISER_POWER.smartDescription": "Whenever you draw a card containing \"Strike\", play it against a random enemy.\nAt the start of your turn, draw [blue]{Amount}[/blue] additional {Amount:plural:card|cards}."
+  "HELLRAISER_POWER.smartDescription": "Whenever you draw a card containing \"Strike\", play it against a random enemy.\nAt the start of your turn, draw [blue]{Amount}[/blue] additional {Amount:plural:card|cards}.",
+
+  "STS2ARIS-SHOCK_POWER.smartDescription": "Whenever attacked by [gold]{ApplierName}[/gold], lose [blue]{Amount}[/blue] HP, then reduce this by [blue]1[/blue]."
 }
