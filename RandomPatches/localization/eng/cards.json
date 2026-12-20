@@ -4,5 +4,7 @@
   "HELLRAISER.description": "Whenever you draw a card containing “Strike”, play it against a random enemy.\nAt the start of your turn, draw 1 additional card.",
   "ORBIT.description": "Every {energyPrefix:energyIcons(4)} you spend, gain {Energy:energyIcons()}.",
   "CRESCENT_SPEAR.description": "Deal {CalculatedDamage:diff()} damage.\nGain {Stars:starIcons()}.\nDeals {ExtraDamage:diff()} additional damage for ALL your cards that have a {singleStarIcon} cost.",
+  "HAND_TRICK.description": "Gain {Block:diff()} [gold]Block[/gold].\nAdd [gold]Sly[/gold] to a card in your [gold]Hand[/gold].",
+  
   "AVEMUJICA-ALEA_IACTA_EST.description": "Gain {StrengthPower:diff()} [gold]Strength[/gold].\nWhenever you take unblocked attack damage, draw that many fewer cards next turn."
 }
