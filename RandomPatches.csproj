@@ -34,6 +34,10 @@
             <HintPath>$(Sts2Path)/../../workshop/content/2868840/3768482939/StS2Aris.dll</HintPath>
             <Private>false</Private>
         </Reference>
+        <Reference Include="Sorceress">
+            <HintPath>$(Sts2Path)/../../workshop/content/2868840/3747506732/TheSorceressMod.dll</HintPath>
+            <Private>false</Private>
+        </Reference>
     </ItemGroup>
 
     <ItemGroup Condition="True"> <!--Allows access to originally private/protected members but may (unlikely to) cause errors.-->

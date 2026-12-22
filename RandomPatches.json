@@ -11,7 +11,8 @@
   [
     {"id": "BaseLib", "min_version": "3.4.8"},
     {"id": "AveMujica", "min_version": "2.4.6"},
-    {"id": "StS2Aris", "min_version": "1.0.22"}
+    {"id": "StS2Aris", "min_version": "1.0.22"},
+    {"id": "TheSorceressMod", "min_version": "0.7.13"}
   ],
   "affects_gameplay": true
 }

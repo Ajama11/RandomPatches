@@ -17,5 +17,9 @@
   "RANDOMPATCHES-AVE_MUJICA_ALEA_IACTA_EST_POWER.smartDescription": "Whenever you take unblocked attack damage, draw that many fewer cards next turn.",
   "RANDOMPATCHES-DRAW_FEWER_CARDS_POWER.title": "Draw Fewer Cards Next Turn",
   "RANDOMPATCHES-DRAW_FEWER_CARDS_POWER.description": "At the start of your next turn, draw [blue]1[/blue] fewer card.",
-  "RANDOMPATCHES-DRAW_FEWER_CARDS_POWER.smartDescription": "At the start of your next turn, draw [blue]{Amount}[/blue] fewer {Amount:plural:card|cards}."
+  "RANDOMPATCHES-DRAW_FEWER_CARDS_POWER.smartDescription": "At the start of your next turn, draw [blue]{Amount}[/blue] fewer {Amount:plural:card|cards}.",
+
+  "THESORCERESSMOD-PRIMED_POWER.description": "Primed creatures take additional damage from your next attack.",
+  "THESORCERESSMOD-PRIMED_POWER.smartDescription": "Receive [blue]{Amount}[/blue] more damage from [gold]{ApplierName}'s[/gold] next attack.",
+  "THESORCERESSMOD-DETONATOR_POWER.smartDescription": "[gold]{ApplierName}[/gold] [gold]Primes[/gold] [blue]{Amount}[/blue] after the next attack."
 }
